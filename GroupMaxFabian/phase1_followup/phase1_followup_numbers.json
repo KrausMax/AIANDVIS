@@ -1,0 +1,378 @@
+{
+ "device": "cuda",
+ "accuracy": 0.9453,
+ "n_errors": 547,
+ "errors_per_true_class": {
+  "T-shirt": 95,
+  "Trouser": 6,
+  "Pullover": 82,
+  "Dress": 51,
+  "Coat": 65,
+  "Sandal": 11,
+  "Shirt": 183,
+  "Sneaker": 18,
+  "Bag": 5,
+  "Boot": 31
+ },
+ "top5_flows": [
+  [
+   82,
+   "Shirt",
+   "T-shirt"
+  ],
+  [
+   69,
+   "T-shirt",
+   "Shirt"
+  ],
+  [
+   46,
+   "Shirt",
+   "Coat"
+  ],
+  [
+   33,
+   "Shirt",
+   "Pullover"
+  ],
+  [
+   31,
+   "Pullover",
+   "Shirt"
+  ]
+ ],
+ "top5_share": 0.47714808043875684,
+ "shirt_error_share": 0.33455210237659966,
+ "footwear_cross_errors": 1,
+ "n_camo": 143,
+ "camo_share_of_errors": 0.26142595978062155,
+ "median_conf": {
+  "correct": 0.9994850158691406,
+  "camo": 0.9519886374473572,
+  "other_errors": 0.6441887021064758
+ },
+ "share_conf_ge90": {
+  "camo": 0.6923076923076923,
+  "other_errors": 0.04702970297029703,
+  "all_errors": 0.21572212065813529
+ },
+ "n_errors_conf_ge90": 118,
+ "camo_among_conf_ge90_errors": 0.8389830508474576,
+ "camo_pairs": [
+  [
+   "Shirt->Pullover",
+   15
+  ],
+  [
+   "T-shirt->Shirt",
+   15
+  ],
+  [
+   "Shirt->T-shirt",
+   15
+  ],
+  [
+   "Shirt->Coat",
+   12
+  ],
+  [
+   "Shirt->Dress",
+   11
+  ],
+  [
+   "Boot->Sneaker",
+   9
+  ],
+  [
+   "Coat->Dress",
+   6
+  ],
+  [
+   "Coat->Shirt",
+   6
+  ]
+ ],
+ "camo_sensitivity": {
+  "log k=5 thr=0.7": 0.3583180987202925,
+  "log k=5 thr=0.8": 0.3583180987202925,
+  "log k=5 thr=0.9": 0.17184643510054845,
+  "log k=10 thr=0.7": 0.3491773308957952,
+  "log k=10 thr=0.8": 0.26142595978062155,
+  "log k=10 thr=0.9": 0.170018281535649,
+  "log k=20 thr=0.7": 0.30895795246800734,
+  "log k=20 thr=0.8": 0.20840950639853748,
+  "log k=20 thr=0.9": 0.1425959780621572,
+  "prob k=10 thr=0.8": 0.44789762340036565
+ },
+ "error_detection_auroc": {
+  "camo": {
+   "confidence": 0.8403821926513135,
+   "logreg_on_logprobs": 0.8001078578672993
+  },
+  "other_errors": {
+   "confidence": 0.9692721573014172,
+   "logreg_on_logprobs": 0.9273827890564366
+  }
+ },
+ "pca50_variance": 0.8626697659492493,
+ "knn10_vote_accuracy": 0.8584,
+ "n_v23_candidates": 175,
+ "train_neighbours": {
+  "correct": {
+   "n": 9453,
+   "maj_equals_pred": 0.8904051623823125,
+   "maj_equals_pred_ci": [
+    0.8839484691443009,
+    0.8965446713985206
+   ],
+   "mean_neighbours_with_pred_label": 8.33661271554004,
+   "mean_neighbours_with_true_label": 8.33661271554004,
+   "v23_criterion": 0.05511477837723474,
+   "v23_criterion_ci": [
+    0.05069249534611434,
+    0.059898507891160975
+   ],
+   "maj_equals_true": 0.8904051623823125
+  },
+  "camo": {
+   "n": 143,
+   "maj_equals_pred": 0.6223776223776224,
+   "maj_equals_pred_ci": [
+    0.540697832016568,
+    0.6976542425998896
+   ],
+   "mean_neighbours_with_pred_label": 5.4825174825174825,
+   "mean_neighbours_with_true_label": 2.6713286713286712,
+   "v23_criterion": 0.44755244755244755,
+   "v23_criterion_ci": [
+    0.36848638099977826,
+    0.5293627298788828
+   ],
+   "maj_equals_true": 0.22377622377622378
+  },
+  "other_errors": {
+   "n": 404,
+   "maj_equals_pred": 0.4430693069306931,
+   "maj_equals_pred_ci": [
+    0.39539151002481265,
+    0.4918196033093838
+   ],
+   "mean_neighbours_with_pred_label": 4.01980198019802,
+   "mean_neighbours_with_true_label": 3.410891089108911,
+   "v23_criterion": 0.2747524752475248,
+   "v23_criterion_ci": [
+    0.23349866671087255,
+    0.3202496512635568
+   ],
+   "maj_equals_true": 0.3341584158415842
+  },
+  "all_errors": {
+   "n": 547,
+   "maj_equals_pred": 0.489945155393053,
+   "maj_equals_pred_ci": [
+    0.4482682573985849,
+    0.5317622994801983
+   ],
+   "mean_neighbours_with_pred_label": 4.4021937842778796,
+   "mean_neighbours_with_true_label": 3.2175502742230346,
+   "v23_criterion": 0.31992687385740404,
+   "v23_criterion_ci": [
+    0.28220903015602417,
+    0.36015639758218587
+   ],
+   "maj_equals_true": 0.3053016453382084
+  }
+ },
+ "fisher_camo_vs_other_maj_eq_pred": {
+  "table": [
+   [
+    89,
+    54
+   ],
+   [
+    179,
+    225
+   ]
+  ],
+  "odds_ratio": 2.0716945996275604,
+  "p_value": 0.00030007040589058
+ },
+ "fisher_camo_vs_other_v23": {
+  "table": [
+   [
+    64,
+    79
+   ],
+   [
+    111,
+    293
+   ]
+  ],
+  "odds_ratio": 2.1384422397080627,
+  "p_value": 0.00024120918741113383
+ },
+ "train_neighbour_effect_robustness": {
+  "k=5 thr=0.7": {
+   "n_camo": 196,
+   "camo": 0.5714285714285714,
+   "other": 0.4444444444444444,
+   "odds_ratio": 1.6666666666666667,
+   "p_value": 0.005630778770911985
+  },
+  "k=5 thr=0.8": {
+   "n_camo": 196,
+   "camo": 0.5714285714285714,
+   "other": 0.4444444444444444,
+   "odds_ratio": 1.6666666666666667,
+   "p_value": 0.005630778770911985
+  },
+  "k=5 thr=0.9": {
+   "n_camo": 94,
+   "camo": 0.648936170212766,
+   "other": 0.45695364238410596,
+   "odds_ratio": 2.196750109793588,
+   "p_value": 0.0009412254995490489
+  },
+  "k=10 thr=0.7": {
+   "n_camo": 191,
+   "camo": 0.6073298429319371,
+   "other": 0.42696629213483145,
+   "odds_ratio": 2.0757894736842104,
+   "p_value": 7.520668185205715e-05
+  },
+  "k=10 thr=0.8": {
+   "n_camo": 143,
+   "camo": 0.6223776223776224,
+   "other": 0.4430693069306931,
+   "odds_ratio": 2.0716945996275604,
+   "p_value": 0.00030007040589058
+  },
+  "k=10 thr=0.9": {
+   "n_camo": 93,
+   "camo": 0.6451612903225806,
+   "other": 0.4581497797356828,
+   "odds_ratio": 2.1503496503496504,
+   "p_value": 0.0013465161063302671
+  },
+  "k=20 thr=0.7": {
+   "n_camo": 169,
+   "camo": 0.6390532544378699,
+   "other": 0.42328042328042326,
+   "odds_ratio": 2.4122950819672133,
+   "p_value": 3.4156231382974164e-06
+  },
+  "k=20 thr=0.8": {
+   "n_camo": 114,
+   "camo": 0.6666666666666666,
+   "other": 0.44341801385681295,
+   "odds_ratio": 2.5104166666666665,
+   "p_value": 2.3184429761442498e-05
+  },
+  "k=20 thr=0.9": {
+   "n_camo": 78,
+   "camo": 0.6794871794871795,
+   "other": 0.4584221748400853,
+   "odds_ratio": 2.504558139534884,
+   "p_value": 0.0003508099068710385
+  }
+ },
+ "reject_below_conf90": {
+  "camo": 0.3076923076923077,
+  "other_errors": 0.9529702970297029,
+  "correct": 0.09118798265101026
+ },
+ "camo_among_conf_ge90_errors_n": [
+  99,
+  118
+ ],
+ "camo_with_majority_true_label": 32,
+ "camo_in_v23": 64,
+ "v23_that_are_camo": 0.3657142857142857,
+ "purity_upper": 0.5875666666666667,
+ "purity_rest": 0.8609888888888889,
+ "upper_share_of_errors": 0.7769652650822669,
+ "v10_examples": {
+  "2985": {
+   "label": "Shirt",
+   "pred": "Pullover",
+   "conf": 0.9961353540420532,
+   "camo": true,
+   "neighbours_with_pred": 9,
+   "neighbours_with_true": 1
+  },
+  "5672": {
+   "label": "T-shirt",
+   "pred": "Shirt",
+   "conf": 0.998391330242157,
+   "camo": true,
+   "neighbours_with_pred": 3,
+   "neighbours_with_true": 7
+  },
+  "5806": {
+   "label": "Shirt",
+   "pred": "T-shirt",
+   "conf": 0.9989703893661499,
+   "camo": true,
+   "neighbours_with_pred": 9,
+   "neighbours_with_true": 1
+  },
+  "68": {
+   "label": "Boot",
+   "pred": "Sneaker",
+   "conf": 0.980176568031311,
+   "camo": true,
+   "neighbours_with_pred": 9,
+   "neighbours_with_true": 1
+  }
+ },
+ "occlusion_n_patches": 144,
+ "occlusion": {
+  "Shirt_to_T-shirt": {
+   "n_errors": 40,
+   "flip_to_true": 0.75,
+   "any_change": 0.85
+  },
+  "T-shirt_to_Shirt": {
+   "n_errors": 40,
+   "flip_to_true": 0.925,
+   "any_change": 0.925
+  },
+  "Shirt_to_Coat": {
+   "n_errors": 40,
+   "flip_to_true": 0.925,
+   "any_change": 1.0
+  },
+  "baseline T-shirt (all correct)": {
+   "n": 200,
+   "any_change": 0.3,
+   "any_change_ci": [
+    0.24074644243406385,
+    0.3667919599332645
+   ]
+  },
+  "baseline T-shirt (correct, conf>0.9)": {
+   "n": 200,
+   "any_change": 0.155,
+   "any_change_ci": [
+    0.11139568514638545,
+    0.211608058937256
+   ]
+  },
+  "baseline Shirt (all correct)": {
+   "n": 200,
+   "any_change": 0.64,
+   "any_change_ci": [
+    0.5714139956562682,
+    0.7033091226866021
+   ]
+  },
+  "baseline Shirt (correct, conf>0.9)": {
+   "n": 200,
+   "any_change": 0.52,
+   "any_change_ci": [
+    0.4510366005581654,
+    0.5882095592051018
+   ]
+  }
+ }
+}
