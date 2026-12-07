@@ -1,0 +1,3 @@
+# Fashion-MNIST download from export_phase1_predictions.py
+data/
+__pycache__/
