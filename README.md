@@ -177,7 +177,7 @@ python shared_model/export_phase1_predictions.py
 The AI-aided pair records how it uses generative AI (prompts, decisions, corrections) and reflects on it.
 
 - **Phase 1** (Maximilian & Fabian, Claude Code): prompt logs and individual reflections in [`Phase 1/GroupMaxFabian - AI aided/ai-interactions/`](Phase%201/GroupMaxFabian%20-%20AI%20aided/ai-interactions/). The joint reflection, including a comparison with the human-only pair, is in [`Phase 1/ai_reflection_midpoint.md`](Phase%201/ai_reflection_midpoint.md).
-- **Phase 2** (Angelina & Adina): logs and reflection in [`Phase 2/GroupAngelinaAdina - AI aided/ai_interactions`](Phase%202/GroupAngelinaAdina%20-%20AI%20aided/ai-interactions/) .
+- **Phase 2** (Angelina & Adina): logs and reflection in [`Phase 2/GroupAngelinaAdina - AI aided/ai_interactions`](Phase%202/GroupAngelinaAdina%20-%20AI%20aided/ai_interactions) .
 
 ## Team
 
