@@ -68,7 +68,7 @@ It documents:
   Phase I: How does the model behave?
   In this phase, you will treat the model as a black box; you don’t look inside it. You only look at inputs and outputs and build up a picture of its behavior from that alone.
   ```
-- ** output summary:** Replaced internal hooks with a `BlackBoxModel` (`predict_proba`) wrapper, generating hierarchical error summaries (intra-group vs. cross-group), calibration curves (ECE), top-1 vs. top-2 decision margins, sliding-window input occlusion maps, and continuous transformation sweeps.
+- **output summary:** Replaced internal hooks with a `BlackBoxModel` (`predict_proba`) wrapper, generating hierarchical error summaries (intra-group vs. cross-group), calibration curves (ECE), top-1 vs. top-2 decision margins, sliding-window input occlusion maps, and continuous transformation sweeps.
 - **Decision:** partially accepted (used for team alignment, not final slides)
 - **Why:** Provided a clear first look at black-box error patterns and helped coordinate in our 2nd team meeting which subsets and behaviors to prioritize, while Fabian built out the comprehensive 31-view notebook.
 - **Problems caused:** none
@@ -82,7 +82,7 @@ It documents:
   what do i need to change about these 4 codeblocks to be in line with Phase 1?
   [Attached Untitled6.ipynb]
   ```
-- **AI output summary:** Identified three white-box remnants to remove (`TSNE` import in Cell 1, `return_features=True` in `ResNet.forward()` in Cell 3, and `embeddings` extraction in Cell 4). Also flagged from the execution traceback that Colab was running on CPU with `pin_memory=True` (~6.34s/iteration), recommending either a T4 GPU runtime or `pin_memory=torch.cuda.is_available()`.
+- **output summary:** Identified three white-box remnants to remove (`TSNE` import in Cell 1, `return_features=True` in `ResNet.forward()` in Cell 3, and `embeddings` extraction in Cell 4). Also flagged from the execution traceback that Colab was running on CPU with `pin_memory=True` (~6.34s/iteration), recommending either a T4 GPU runtime or `pin_memory=torch.cuda.is_available()`.
 - **Decision:** accepted
 - **Why:** Cleaned the baseline notebook so it strictly respected Phase I constraints and eliminated hardware warnings.
 - **Problems caused:** Training ResNet-18 from scratch without a GPU remained too slow for quick iteration, motivating the later switch to loading a pre-trained `.pth` checkpoint.
@@ -112,7 +112,7 @@ It documents:
   ```text
   Concept 1 seems very promising, can you create such an interactive visualizer
   ```
-- **AI output summary:** Implemented `BlackBoxStressTester` using `ipywidgets`, combining class and outcome filters (`All`, `Correct`, `Misclassified`, `Cliffhangers`), live transformation sliders (rotation, scale, X/Y translation, contrast, brightness, Gaussian noise, horizontal flip), a configurable occlusion box (`Size`, `X`, `Y`, `Fill`), and a 3-panel plot comparing baseline vs. perturbed probabilities with a prediction-flip alert banner.
+- **output summary:** Implemented `BlackBoxStressTester` using `ipywidgets`, combining class and outcome filters (`All`, `Correct`, `Misclassified`, `Cliffhangers`), live transformation sliders (rotation, scale, X/Y translation, contrast, brightness, Gaussian noise, horizontal flip), a configurable occlusion box (`Size`, `X`, `Y`, `Fill`), and a 3-panel plot comparing baseline vs. perturbed probabilities with a prediction-flip alert banner.
 - **Decision:** modified
 - **Why:** The interactive UI and live probability bar charts worked well out of the box, but the code expected the model to be trained in the same session right before running.
 - **Problems caused:** Could not be launched standalone without re-running the training loop on every startup.
