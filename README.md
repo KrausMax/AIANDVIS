@@ -121,6 +121,7 @@ AIANDVIS/
 ├── team-info.json                         team members
 ├── workload.json                          workload split
 ├── shared_model/                          the one model all Phase 2 work uses (see above)
+├── Final Presentation.txt                 link to presentation and slides on Google Drive
 ├── Phase 1/
 │   ├── Key_Visualisation_Phase1_Team_Kangaroos.pdf
 │   ├── ai_reflection_midpoint.md          GenAI reflection, Phase 1
@@ -133,10 +134,12 @@ AIANDVIS/
 │   └── GroupAngelinaAdina - human/
 │       └── Vis4AI.ipynb
 └── Phase 2/
+    ├── AI and Visualisation - Team Kangaroos - Final Presentation.pdf
     ├── GroupMaxFabian - human/
     │   ├── Phase2_Visualisations.ipynb
     │   └── Max_GradCAM.ipynb
     └── GroupAngelinaAdina - AI aided/
+        ├── ai-interactions/               prompt logs and individual reflections
         ├── AIxVis_phase_2 - Adina.ipynb
         └── phase2_additions_merged - Angelina.ipynb
 ```
