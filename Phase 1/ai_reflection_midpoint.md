@@ -20,13 +20,13 @@ This file was drafted with AI help from the session logs and the two individual 
 |---|---|---|
 | Course rules, topic and dataset ideas | AI: topic lists and dataset check. Two AI topics replaced after our objection, its dataset advice rejected by the group | no AI: own exploration of topics |
 | Choice of model, task and direction | no AI: group decision (Fashion-MNIST + ResNet-18) | no AI: group decision |
-| First code: data, model, training | n/a | AI: starter notebook `InitialModelAndVis.ipynb` (94.22 %) |
+| First code: data, model, training | n/a | AI: starter notebook InitialModelAndVis.ipynb (initially included white-box Grad-CAM/t-SNE; stripped down to strict black-box outputs after Max's corrections) |
 | Broad black-box analysis | AI: notebook with 31 visualisations and computed takeaways (`Phase1_BlackBox_Visualizations.ipynb`, 94.53 %) | AI: first looks at the data, used to steer the team meeting |
 | Understanding errors, choosing what matters | no AI: reading the 31 views and choosing with the partner | no AI: understanding data, model and error behaviour |
-| Interactive tool | n/a | AI: 4 design concepts first ("dont code yet, only give ideas"), then one implemented: `interactiveVisualizer.ipynb` *(Max to confirm)* |
+| Interactive tool | n/a | AI: 4 design concepts first ("dont code yet, only give ideas"), then Concept 1 ("What-If" Stress-Tester & Occlusion Canvas) implemented in interactiveVisualizer.ipynb and adapted to load a zipped cross-device .pth checkpoint standalone |
 | Checking the findings | AI: 4 own claims corrected, 2 extra seeds (started by the AI, not by us) | n/a |
-| Slides | AI: V10, V3 and V27 redrawn and texts drafted. No AI: what goes into the video | no AI: insights, discussion, presentation *(Max to confirm)* |
-| After the feedback (3 Dec) | AI as sparring partner: our claims challenged and tested, see `interactions_fabian.md` §7 | *(Max to add)* |
+| Slides | AI: V10, V3 and V27 redrawn and texts drafted. No AI: what goes into the video | no AI: insights, discussion, presentation |
+| After the feedback (3 Dec) | AI as sparring partner: our claims challenged and tested, see `interactions_fabian.md` §7 | expanded `interactions_max.md` aswell |
 
 **Time (Fabian, from the session logs):**
 - The 31-view notebook took one prompt and about 35 minutes, including training and three runs.
@@ -39,7 +39,7 @@ This file was drafted with AI help from the session logs and the two individual 
 
 - **Breadth:** far more views than we could have coded by hand in the same time (31 views in eight families: errors, confidence, output space, input space, image attributes, training data, perturbations, training dynamics). Max would not have attempted an interactive component without an LLM *(from his notes)*.
 - **Depth:** breadth did not turn into depth on its own. The midpoint deck showed 3 of the AI-aided pair's views with one-line captions. Depth came only when we picked single findings and tested them. Section 7 of `interactions_fabian.md` is the clearest example.
-- **Black-box discipline:** the generated notebook only reaches the model through a `predict_proba` wrapper, so no activations or gradients are used in Phase I. This was a structural safeguard, not a manual check.
+- **Black-box discipline:** When Phase I constraints were not stated upfront, the AI defaulted to white-box methods (Grad-CAM and internal avgpool t-SNE). Once Max enforced the Phase I black-box rule, the refactored code and Fabian's 31-view notebook restricted model access strictly to input-output predict_proba queries.
 - **Speed vs. checking cost:** code generation was fast. Every claim, however, had to be checked: 4 claims were corrected on 6 Nov and 3 more were weakened on 3 Dec.
 
 ## 3 · Failure patterns we observed
@@ -51,7 +51,7 @@ This file was drafted with AI help from the session logs and the two individual 
    - "fragile errors" (one patch also changes 64–65 % of correct Shirt predictions)
    - "no output-based check can flag them" (confidence still separates camouflaged errors from correct predictions with AUROC 0.84)
 3. **Corrections get lost between conversations.** One day after the AI retracted "fragile errors", a new conversation wrote the same phrase into the slide text.
-4. **Silent design decisions.** The augmentation of the AI-generated starter code (horizontal flip + 2-px crop) was never explicitly chosen by the team. The human-only pair used horizontal/vertical flips, rotation and translation. As a result, the two pairs analysed two different trained models (94.53 % vs. 92.10 %) *(Max to confirm the origin of the starter code)*.
+4. **Silent design decisions.** The augmentation of the AI-generated starter code (RandomHorizontalFlip + 2-px RandomCrop) was silently chosen by the AI in Max's initial notebook without an explicit prompt. The human-only pair used horizontal/vertical flips, rotation and translation, resulting in two differently trained models (94.53 % vs. 92.10 %).
 5. **Parameter-dependent numbers presented as fixed.** "26.1 % camouflaged" depends on k and the threshold: 14–36 % over 9 settings. The generated text did not say so.
 6. **Verification only when the AI volunteered it.** The seed check and the claim corrections were started by the AI. Our prompts asked for output, not for checks.
 7. **Captions without method.** We copied takeaways onto slides without the input representation and method, so the reviewers could not tell how the images were embedded (midpoint feedback).
