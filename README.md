@@ -177,7 +177,7 @@ python shared_model/export_phase1_predictions.py
 The AI-aided pair records how it uses generative AI (prompts, decisions, corrections) and reflects on it.
 
 - **Phase 1** (Maximilian & Fabian, Claude Code): prompt logs and individual reflections in [`Phase 1/GroupMaxFabian - AI aided/ai-interactions/`](Phase%201/GroupMaxFabian%20-%20AI%20aided/ai-interactions/). The joint reflection, including a comparison with the human-only pair, is in [`Phase 1/ai_reflection_midpoint.md`](Phase%201/ai_reflection_midpoint.md).
-- **Phase 2** (Angelina & Adina): logs and reflection in `Phase 2/GroupAngelinaAdina - AI aided/ai_interactions` .
+- **Phase 2** (Angelina & Adina): logs and reflection in [`Phase 2/GroupAngelinaAdina - AI aided/ai_interactions`](Phase%202/GroupAngelinaAdina%20-%20AI%20aided/ai-interactions/) .
 
 ## Team
 
@@ -188,5 +188,5 @@ The AI-aided pair records how it uses generative AI (prompts, decisions, correct
 | Angelina Das | [@angelinaa7](https://github.com/angelinaa7) | Human-only | AI-aided |
 | Adina Bulai | [@abisrandom](https://github.com/abisrandom) | Human-only | AI-aided |
 
-The workload is split equally (25 % each, see [`workload.json`](workload.json)).
+The workload is split equally (25 % each; see [`workload.json`](workload.json)).
 
