@@ -9,8 +9,6 @@ It documents:
 - Failure patterns observed during prompting and debugging
 - Best practices derived for Phase II
 
-*(For Fabian's log, see [`interactions_fabian.md`](interactions_fabian.md); for our combined summary, see [`ai_reflection_midpoint.md`](ai_reflection_midpoint.md)).*
-
 ---
 
 ## Summary: Failure Patterns & Best Practices
