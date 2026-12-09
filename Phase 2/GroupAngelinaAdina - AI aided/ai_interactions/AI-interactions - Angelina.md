@@ -49,13 +49,11 @@ It documents:
 
 - **Prompt (important ones):**
   ```text
-  here is a project I’m working on, these are the project files for context 
-We are in the phase 2 of our project and want to look into our model and understand its predictions and errors better
-What are the best methods to visualise the functioning of the model
-
-  ```
-
-  (plus uploads of our Phase 1 notebooks and the other pair's Phase 1 and notebooks)
+  here is a project I’m working on, these are the project files for context
+  We are in the phase 2 of our project and want to look into our model and understand its predictions and errors better
+  What are the best methods to visualise the functioning of the model ```
+(plus uploads of our Phase 1 notebooks and the other pair's Phase 1 and notebooks)
+  
 - **output summary:** Summarised our Phase 1 findings (Shirt confused with T-shirt/Pullover/Coat; Sandal→Sneaker), proposed hypotheses and technique pairs (Grad-CAM, kNN, layer-wise probes), 
 
 | Visualisation | Main Research Question |
